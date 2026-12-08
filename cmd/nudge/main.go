@@ -129,7 +129,13 @@ func main() {
 		Frameless:     true,
 		AlwaysOnTop:   true,
 		DisableResize: true,
-		URL:           "/index.html",
+		// 窓の外をクリックしたら閉じる
+		HideOnFocusLost: true,
+		URL:             "/index.html",
+		// 角を四角にすると Borderless の窓になり、AeroSpace などがタイル分割しない
+		Mac: application.MacWindow{
+			CornerType: application.MacWindowCornerTypeSquare,
+		},
 	})
 
 	settingsWindow = app.Window.NewWithOptions(application.WebviewWindowOptions{
