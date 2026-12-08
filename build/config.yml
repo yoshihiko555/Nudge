@@ -7,11 +7,11 @@ version: '3'
 info:
   companyName: "My Company" # The name of the company
   productName: "Nudge" # The name of the application
-  productIdentifier: "com.mycompany.myproduct" # The unique product identifier
+  productIdentifier: "com.yoshihiko555.nudge" # The unique product identifier
   description: "A program that does X" # The application description
   copyright: "(c) 2025, My Company" # Copyright text
   comments: "Some Product Comments" # Comments
-  version: "0.0.1" # The application version
+  version: "0.1.0" # The application version
 
 # iOS build configuration (uncomment to customise iOS project generation)
 # Note: Keys under `ios` OVERRIDE values under `info` when set.
