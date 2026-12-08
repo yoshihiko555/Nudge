@@ -6,7 +6,7 @@ vars:
   APP_NAME: "Nudge"
   BIN_DIR: "bin"
   # go.mod の Wails と同じ版にそろえる（@latest にすると、別の版の wails3 が使われる）
-  WAILS: "go run github.com/wailsapp/wails/v3/cmd/wails3@v3.0.0-alpha.53"
+  WAILS: "go run github.com/wailsapp/wails/v3/cmd/wails3@v3.1.0"
   VITE_PORT: "{{.WAILS_VITE_PORT | default 9245}}"
 
 tasks:
